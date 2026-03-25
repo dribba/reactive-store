@@ -13,7 +13,7 @@
     "build-w": "webpack --config webpack.config.js --watch"
   },
   "dependencies": {
-    "lodash": "~3.10.0"
+    "lodash": "~4.17.23"
   },
   "devDependencies": {
     "babel-core": "^6.2.1",
